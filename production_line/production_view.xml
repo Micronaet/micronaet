@@ -49,8 +49,9 @@
                         <field name="note_pr" colspan="2" nolabel="1" invisible="1"/>
                         <field name="note_oc" colspan="2" nolabel="1" invisible="1"/>
 
-                        <label for="note_ddt" colspan="2"/>
-                        <label for="note_all_document" colspan="2"/>
+                        <label for="note_ddt" colspan="4"/>
+                        <!--11/12/2026 Rimosso su richiesta Cassandra:-->
+                        <label for="note_all_document" colspan="2" invisible="1"/>
 
                         <field name="note_ddt" colspan="2" nolabel="1"/>
                         <field name="note_all_document" colspan="2" nolabel="1"/>
@@ -58,7 +59,8 @@
                         <separator string="Direttive interne per reparti:" colspan="4"/>
                         <field name="note_packaging" colspan="4"/>
                         <field name="note_delivery" colspan="4"/>
-                        <field name="note_accounting" colspan="4"/>
+                        <!--11/12/2026 Rimosso su richiesta Cassandra:-->
+                        <field name="note_accounting" colspan="4" invisible="1"/>
 
                         <!--Cassandra ha richiesto di nasconderle, lasciato solo le due utilizzate per ora-->
                         <field name="note_mrp" colspan="4" invisible="1"/>
