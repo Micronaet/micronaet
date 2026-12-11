@@ -53,8 +53,9 @@
                         <!--11/12/2026 Rimosso su richiesta Cassandra:-->
                         <label for="note_all_document" colspan="2" invisible="1"/>
 
-                        <field name="note_ddt" colspan="2" nolabel="1"/>
-                        <field name="note_all_document" colspan="2" nolabel="1"/>
+                        <field name="note_ddt" colspan="4" nolabel="1"/>
+                        <!--11/12/2026 Rimosso su richiesta Cassandra:-->
+                        <field name="note_all_document" colspan="2" nolabel="1" invisible="1"/>
 
                         <separator string="Direttive interne per reparti:" colspan="4"/>
                         <field name="note_packaging" colspan="4"/>
