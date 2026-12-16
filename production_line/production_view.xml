@@ -969,7 +969,7 @@
                                 </field>
                             </group>
                             <group string="Note interne: Gestione Recuperi">
-                                <field name="internal_note_recovery_management" colspan="4" molabel="1" />
+                                <field name="internal_note_recovery_management" colspan="4" nolabel="1" />
                             </group>
                         </page>
                         <page string="Bolle di lavorazione">
