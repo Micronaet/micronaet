@@ -967,6 +967,8 @@
                                         <field name="accounting_qty" />
                                     </tree>
                                 </field>
+
+                                <field name="internal_note_recovery_management"/>
                             </group>
                         </page>
                         <page string="Bolle di lavorazione">

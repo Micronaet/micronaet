@@ -2121,8 +2121,7 @@ class mrp_production_extra(osv.osv):
             res[production.id] = {}
             res[production.id]['total_production_material'] = 0.0
             for material in production.bom_material_ids:
-                res[production.id]['total_production_material'] += \
-                    material.quantity
+                res[production.id]['total_production_material'] += material.quantity
             res[production.id]['total_production_material_anomaly'] = not (
                 res[production.id]['total_production_material'] ==
                 production.product_qty)
@@ -2168,6 +2167,9 @@ class mrp_production_extra(osv.osv):
         'accounting_qty': fields.related(
             'product_id','accounting_qty', type='float',
             digits=(16, 3), string='Accounting Q.ty', store=False),
+
+        'internal_note_recovery_management': fields.text(
+            'Note per gestione recuperi', help='Invia nota a reparto che gestisce i recuperi'),
 
         # Total quantity values:
         'lavoration_planned': fields.function(
